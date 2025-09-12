@@ -1,5 +1,4 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
 
 export function ProjectsSection() {
   const projects = [
@@ -48,14 +47,14 @@ export function ProjectsSection() {
               <CardContent>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.technologies.map((tech, techIndex) => (
-                    <span key={techIndex} className="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">
+                    <span
+                      key={techIndex}
+                      className="px-3 py-1 bg-primary/10 text-primary-foreground bg-primary text-sm rounded-full"
+                    >
                       {tech}
                     </span>
                   ))}
                 </div>
-                <Button className="w-full bg-transparent" variant="outline">
-                  View Project
-                </Button>
               </CardContent>
             </Card>
           ))}

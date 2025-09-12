@@ -87,10 +87,10 @@ export function ContactSection() {
               <h3 className="text-xl font-semibold text-foreground mb-4">Contact Information</h3>
               <div className="space-y-3">
                 <p className="text-muted-foreground">
-                  <strong className="text-foreground">Email:</strong> kevin.xia@example.com
+                  <strong className="text-foreground">Email:</strong> HerobrineXia@outlook.com
                 </p>
                 <p className="text-muted-foreground">
-                  <strong className="text-foreground">Location:</strong> Available for remote work
+                  <strong className="text-foreground">Location:</strong> University of Illinois at Urbana-Champaign
                 </p>
               </div>
             </div>
@@ -98,14 +98,10 @@ export function ContactSection() {
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-4">Connect With Me</h3>
               <div className="flex gap-4">
-                <Button variant="outline" size="sm">
-                  GitHub
-                </Button>
-                <Button variant="outline" size="sm">
-                  LinkedIn
-                </Button>
-                <Button variant="outline" size="sm">
-                  Twitter
+                <Button variant="outline" size="sm" asChild>
+                  <a href="https://github.com/HerobrineXia" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                  </a>
                 </Button>
               </div>
             </div>
