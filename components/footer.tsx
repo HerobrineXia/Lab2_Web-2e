@@ -11,12 +11,6 @@ export function Footer() {
             <a href="#" className="text-background/80 hover:text-background transition-colors">
               GitHub
             </a>
-            <a href="#" className="text-background/80 hover:text-background transition-colors">
-              LinkedIn
-            </a>
-            <a href="#" className="text-background/80 hover:text-background transition-colors">
-              Twitter
-            </a>
           </div>
         </div>
       </div>
