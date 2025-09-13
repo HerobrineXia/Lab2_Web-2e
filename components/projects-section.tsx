@@ -3,6 +3,13 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 export function ProjectsSection() {
   const projects = [
     {
+      title: "Draw and Guess – Real Time",
+      description:
+        "A Java-based multiplayer word guessing game for 2-8 players where one player draws a secret word while others guess in real time. Features Java Swing GUI, networking synchronization, and was developed for university coursework (CSCI-4963).",
+      image: "/draw-and-guess-game-screenshot.jpg",
+      technologies: ["Java", "Java Swing", "Networking", "GUI Design"],
+    },
+    {
       title: "Tower Defense Game",
       description:
         "An engaging tower defense game built with Unity and C#, featuring multiple levels, enemy types, and strategic gameplay mechanics.",
@@ -10,18 +17,11 @@ export function ProjectsSection() {
       technologies: ["Unity", "C#", "Game Design"],
     },
     {
-      title: "Web Portfolio",
+      title: "Lime Companion",
       description:
-        "A responsive personal portfolio website showcasing projects and skills, built with modern web technologies.",
-      image: "/modern-web-portfolio-design.jpg",
-      technologies: ["React", "Next.js", "Tailwind CSS"],
-    },
-    {
-      title: "Task Management App",
-      description:
-        "A full-stack task management application with user authentication, real-time updates, and collaborative features.",
-      image: "/task-management-app.png",
-      technologies: ["Python", "SQL", "Web Development"],
+        "A frontend web application built with Next.js, TypeScript, and Tailwind CSS for managing loadouts in Destiny 2. Features Bungie API integration, OAuth authentication, inventory management, and state management with context providers. Open source under MIT license.",
+      image: "/lime-companion-destiny2-app.jpg",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Bungie API", "OAuth"],
     },
   ]
 
